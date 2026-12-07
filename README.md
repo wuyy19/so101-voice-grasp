@@ -2,9 +2,12 @@
 
 在桌上的红盒和白瓶之间，说一句「拿不是瓶子的那个」，执行臂该伸向哪里，又该在什么时候闭爪？这个项目把两个问题分开处理。Qwen 根据语音和桌面画面选出目标，经过微调的 SmolVLA 根据目标框、双机位画面与六轴状态给出接近动作。夹持和抬升阶段用腕部相机观察爪内滑动，用固定相机检查盒底是否完全离桌。
 
-[![左侧为桌面相机，右侧为腕部相机，红盒已被夹起](media/grasp-preview.jpg)](media/grasp-and-place.mp4)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/grasp-preview.jpg">
+  <img src="media/grasp-demo.gif" alt="实机双视角：左边看红盒离开桌面再放回，右边看盒子在两根夹指之间的位置。">
+</picture>
 
-**[看 29 秒实机录像](media/grasp-and-place.mp4)** · [直接播放或下载 MP4](media/grasp-and-place.mp4?raw=true) · [实机复盘](docs/field-notes.md) · [训练与评估](docs/training.md)
+**[下载完整实机录像（MP4，29 秒）](media/grasp-and-place.mp4?raw=true)** · [实机复盘](docs/field-notes.md) · [训练与评估](docs/training.md)
 
 录像从目标框已确定时开始。红盒重新摆位后，策略给出一段 50 步动作；第一步就有闭爪倾向，当时两指还没跨过盒子。本轮取第 5 步的肩、肘、腕俯仰目标接近纸盒，随后根据两路画面分段调整。最后能看到整个盒底离桌，再放回、开爪、撤离。
 
