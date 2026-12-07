@@ -1,0 +1,157 @@
+{
+  "metric": "Mean absolute action error in per-domain training standard deviations. Models are scored on valid future actions, averaged per episode. Paired delta is alternative-box MAE minus target-box MAE, evaluated with the same noise, observations and demonstrated action.",
+  "split_episodes": {
+    "local": {
+      "train": 26,
+      "val": 4,
+      "test": 3
+    },
+    "cube": {
+      "train": 316,
+      "val": 41,
+      "test": 35
+    },
+    "tools": {
+      "train": 29,
+      "val": 10,
+      "test": 12
+    },
+    "bowl": {
+      "test": 22,
+      "train": 76,
+      "val": 9
+    }
+  },
+  "stages": {
+    "calibration_stage": {
+      "selected_step": 700,
+      "completed_steps": 800,
+      "max_reserved_gib": 3.564453125,
+      "score": 0.42703931305858955
+    },
+    "multiobject": {
+      "selected_step": 1800,
+      "completed_steps": 1800,
+      "max_reserved_gib": 3.537109375,
+      "score": 0.4125282994288548
+    },
+    "target_refined": {
+      "selected_step": 600,
+      "completed_steps": 700,
+      "max_reserved_gib": 3.59375,
+      "score": 0.39995481887209866
+    }
+  },
+  "validation_at_selected_step": {
+    "bowl": {
+      "mae": 0.5365553511268701,
+      "episodes": 9,
+      "windows": 27,
+      "paired_episodes": 0,
+      "paired_windows": 0,
+      "paired_correct_mae": null,
+      "paired_wrong_mae": null,
+      "paired_delta": null,
+      "paired_episode_win": null,
+      "paired_delta_episode_bootstrap_95": null
+    },
+    "cube": {
+      "mae": 0.4121610929489996,
+      "episodes": 41,
+      "windows": 123,
+      "paired_episodes": 37,
+      "paired_windows": 111,
+      "paired_correct_mae": 0.414427905187093,
+      "paired_wrong_mae": 0.5806149872821722,
+      "paired_delta": 0.1661870820950792,
+      "paired_episode_win": 0.8918918918918919,
+      "paired_delta_episode_bootstrap_95": [
+        0.12217900082374517,
+        0.21238489114297648
+      ]
+    },
+    "local": {
+      "mae": 0.3662959204945194,
+      "episodes": 4,
+      "windows": 16,
+      "paired_episodes": 0,
+      "paired_windows": 0,
+      "paired_correct_mae": null,
+      "paired_wrong_mae": null,
+      "paired_delta": null,
+      "paired_episode_win": null,
+      "paired_delta_episode_bootstrap_95": null
+    },
+    "tools": {
+      "mae": 0.39382575575054607,
+      "episodes": 10,
+      "windows": 30,
+      "paired_episodes": 8,
+      "paired_windows": 24,
+      "paired_correct_mae": 0.37878026390714514,
+      "paired_wrong_mae": 0.4418004694019875,
+      "paired_delta": 0.06302020549484237,
+      "paired_episode_win": 0.75,
+      "paired_delta_episode_bootstrap_95": [
+        0.02205127383987684,
+        0.10732020007111727
+      ]
+    }
+  },
+  "held_out_test": {
+    "bowl": {
+      "mae": 0.5265843414863917,
+      "episodes": 22,
+      "windows": 66,
+      "paired_episodes": 0,
+      "paired_windows": 0,
+      "paired_correct_mae": null,
+      "paired_wrong_mae": null,
+      "paired_delta": null,
+      "paired_episode_win": null,
+      "paired_delta_episode_bootstrap_95": null
+    },
+    "cube": {
+      "mae": 0.4102225010532132,
+      "episodes": 35,
+      "windows": 105,
+      "paired_episodes": 34,
+      "paired_windows": 102,
+      "paired_correct_mae": 0.4084864483834387,
+      "paired_wrong_mae": 0.5028929893474908,
+      "paired_delta": 0.09440654096405204,
+      "paired_episode_win": 0.7941176470588235,
+      "paired_delta_episode_bootstrap_95": [
+        0.059748571338028675,
+        0.1298858043654179
+      ]
+    },
+    "local": {
+      "mae": 0.534072157118571,
+      "episodes": 3,
+      "windows": 12,
+      "paired_episodes": 0,
+      "paired_windows": 0,
+      "paired_correct_mae": null,
+      "paired_wrong_mae": null,
+      "paired_delta": null,
+      "paired_episode_win": null,
+      "paired_delta_episode_bootstrap_95": null
+    },
+    "tools": {
+      "mae": 0.5563146960974206,
+      "episodes": 12,
+      "windows": 36,
+      "paired_episodes": 8,
+      "paired_windows": 24,
+      "paired_correct_mae": 0.5683802601563313,
+      "paired_wrong_mae": 0.5848941835352361,
+      "paired_delta": 0.016513923378904886,
+      "paired_episode_win": 0.5,
+      "paired_delta_episode_bootstrap_95": [
+        -0.033652056497708624,
+        0.07316392013214874
+      ]
+    }
+  }
+}
